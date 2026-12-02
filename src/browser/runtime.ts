@@ -892,7 +892,6 @@ export class BrowserRuntime {
                 throw new Error(READ_ONLY_REQUEST_GUARD_WAS_NOT_INSTALLED);
             }
         }
-        // Calibrate the owned blank page before application startup can replace its DOM.
         await this.captureMediaClock();
         this.lifecycle.assertStarting();
         const available = (await this.client.listTools()) as {
